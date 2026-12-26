@@ -1,0 +1,211 @@
+:root{
+    --Background : #EEE5D7;
+    --Links-Buttons : #B65D3C;
+    --MainTitles:#49352F;
+    --Text:#A6A18C;
+}
+body{
+    background-color: var(--Background);
+    font-family: "Dela Gothic One";
+}
+h3{
+    color: var(--MainTitles);
+    margin-left: 3em;
+}
+header {
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+   
+
+}
+#NavBar{
+    text-decoration: none;
+    color: var(--Links-Buttons);
+    width: 50%;
+    margin-left: 2em;
+    margin-right: 3em;
+}
+.Speciality{
+    text-align: center;
+    width: 90%;
+    font-size: 50px;
+        color: var(--MainTitles);
+
+}
+.ME{
+        width: 70%;
+    margin-left: 6em;
+font-size: 18px;
+text-align: center;
+}
+p{
+    
+    width: 50%;
+    color: var(--Text);
+    margin-left: 3em;
+}
+main{
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+   
+}
+.Social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-right: 8em;
+}
+
+.Social img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-left: 2em;
+}
+
+.Social a:nth-child(2) img,
+.Social a:nth-child(3) img {
+    width: 62px;
+    height: 62px;
+}
+img{
+    width: 70px;
+    height: 70px;
+}
+.title{
+color:var(--Links-Buttons);
+text-align: center;
+}
+.SousTille{
+color:var(--MainTitles);
+margin-left: 3em;
+}
+.LongForm {
+    display: flex;
+    justify-content: space-between;
+align-items: center; 
+    margin-left: 2em;
+}
+.LongForm iframe{
+    margin-left: 4em;
+        width: 350px;
+        aspect-ratio: 16 / 9;
+}
+.ShortForm {
+    display: flex;
+    justify-content: space-between;
+align-items: center; 
+ }
+.ShortForm iframe{
+    margin-left: 2em;
+        width: 200px;
+        aspect-ratio: 9 / 16;
+}
+
+.LongForm iframe,
+.ShortForm iframe {
+    border: 0;
+    border-radius: 20px;
+}
+.LongForm,
+.ShortForm {
+    justify-content: space-evenly;
+}
+.AboutMe{
+    color: var(--MainTitles);
+    margin-left: 3em;
+}
+.AbdoutmeP{
+    margin-left: 10em;
+    font-size: 18px;
+    width: 70%;
+}
+.abdoutMeTitle {
+    width: 100%;
+    text-align: center;
+    color: var(--Links-Buttons);
+}
+.MyImage {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 6em;
+}
+
+.MyImage img {
+    width: 100%;
+    max-width: 360px;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+.Mycontact{
+    text-align: center;
+    color: var(--MainTitles);
+}
+.social-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 300px;
+    padding: 15px 20px;
+    background-color:var(--Links-Buttons);
+    border-radius: 15px;
+    width: 75%;
+}
+span{
+    color: white;
+    font-size: 20px;
+}
+.Contacts {
+     display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    margin-left: 5em;
+    margin-top: 3em;
+}
+.transition {
+    position: fixed;
+    inset: 0;
+    background:var(--Background);
+    z-index: 9999;
+    transform: scaleY(0);
+    transform-origin: top;
+}
+.MyImage {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 6em;
+}
+
+.MyImage img {
+    width: 100%;
+    max-width: 500px;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+.MyImageMe{
+      width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 6em;
+}
+.MyImageMe img {
+    width: 100%;
+    max-width: 500px;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
